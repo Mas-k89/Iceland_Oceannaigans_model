@@ -3,7 +3,7 @@
 
 **Work in progress.** This repository holds an early version of the setup; more will be added as the work develops.
 
-A regional ocean model of **Mjóifjörður**, **Norðfjörður**  (East Fjords, Iceland) **Ísafjarðardjúp** (West Fjords, Iceland), simulating currents, temperature,
+Development of a regional ocean model of **Mjóifjörður**, **Norðfjörður**  (East Fjords, Iceland) **Ísafjarðardjúp** (West Fjords, Iceland), simulating currents, temperature,
 salinity and sea level with tides, rivers and the atmosphere. 
 
 Masoumeh Kazemi, Marine and Freshwater Research Institute (Hafrannsóknastofnun, MFRI), Iceland.
