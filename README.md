@@ -1,6 +1,6 @@
 
 # Iceland_Oceananigans_model
-isafjardardjup_2023.jl is a regional ocean model setup for Ísafjarðardjúp, the fjords of northwest Iceland and Mjoifjorður in the east of Iceland, built on the Julia package Oceananigans.jl.
+isafjardardjup_2023.jl is a regional ocean model setup for Ísafjarðardjúp, the fjords of northwest Iceland and Mjoifjorður in the east of Iceland, built on the Julia package Oceananigans.jl and NumericalEarth.jl.
 
 
 
